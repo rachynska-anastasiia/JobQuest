@@ -57,16 +57,3 @@ Temporary Items
 # GameMaker temporary files
 *.resource_order
 *.old
-*.backup
-*.gmx
-*.yy
-*.yyp
-*.yym
-*.exe
-*.dll
-*.log
-*.pdb
-*.obj
-*.swp
-*.ds_store
-*.app

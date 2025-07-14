@@ -36,9 +36,11 @@
   "name":"StevesJobQuest",
   "resources":[
     {"id":{"name":"oPlayer","path":"objects/oPlayer/oPlayer.yy",},},
+    {"id":{"name":"oPrinter","path":"objects/oPrinter/oPrinter.yy",},},
     {"id":{"name":"rEnter","path":"rooms/rEnter/rEnter.yy",},},
     {"id":{"name":"rFirstGame","path":"rooms/rFirstGame/rFirstGame.yy",},},
     {"id":{"name":"sPlayer","path":"sprites/sPlayer/sPlayer.yy",},},
+    {"id":{"name":"sPrinter","path":"sprites/sPrinter/sPrinter.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",

@@ -35,14 +35,16 @@
   },
   "name":"StevesJobQuest",
   "resources":[
-    {"id":{"name":"Object1","path":"objects/Object1/Object1.yy",},},
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
-    {"id":{"name":"Sprite1","path":"sprites/Sprite1/Sprite1.yy",},},
+    {"id":{"name":"oPlayer","path":"objects/oPlayer/oPlayer.yy",},},
+    {"id":{"name":"rEnter","path":"rooms/rEnter/rEnter.yy",},},
+    {"id":{"name":"rFirstGame","path":"rooms/rFirstGame/rFirstGame.yy",},},
+    {"id":{"name":"sPlayer","path":"sprites/sPlayer/sPlayer.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"rEnter","path":"rooms/rEnter/rEnter.yy",},},
+    {"roomId":{"name":"rFirstGame","path":"rooms/rFirstGame/rFirstGame.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

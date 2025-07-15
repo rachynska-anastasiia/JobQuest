@@ -22,10 +22,10 @@ else
 }
 
 
-// --- Взаємодія із принтером ---
+// --- Взаємодія із принтером, працівником та смітником ---
 if (keyboard_check_pressed(vk_space))
 {
-	if(hold_document == -1)
+	if (hold_document == -1)
 	{
 		// пошук найближчого принтера
 		var nearest_printer = noone;
@@ -71,7 +71,28 @@ if (keyboard_check_pressed(vk_space))
 				nearest_worker.alert_alpha = 1;
 		}
 	}
+	
+	// Викинути документ
+	if (hold_document != -1)
+	{
+		var nearest_bin = noone;
+		var nearest_dist = interact_radius;
+		
+		with (oTrashBin)
+		{
+			var dist = point_distance(x, y, other.x, other.y);
+			if (dist <= other.interact_radius and dist < nearest_dist)
+			{
+				nearest_bin = id;
+				nearest_dist = dist;
+			}
+		}
+	
+		if (nearest_bin != noone)
+			hold_document = -1;
+	}
 }
+
 
 // --- IDLE анімація ---
 if x_spd == 0 and y_spd == 0 {image_index = 0;}

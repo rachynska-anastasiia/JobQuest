@@ -10,8 +10,8 @@
   "name":"oWorker",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"FirstGame",
+    "path":"folders/Objects/FirstGame.yy",
   },
   "parentObjectId":null,
   "persistent":false,

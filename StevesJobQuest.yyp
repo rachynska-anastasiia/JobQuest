@@ -37,16 +37,18 @@
   "resources":[
     {"id":{"name":"oPlayer","path":"objects/oPlayer/oPlayer.yy",},},
     {"id":{"name":"oPrinter","path":"objects/oPrinter/oPrinter.yy",},},
+    {"id":{"name":"oWorker","path":"objects/oWorker/oWorker.yy",},},
     {"id":{"name":"rEnter","path":"rooms/rEnter/rEnter.yy",},},
     {"id":{"name":"rFirstGame","path":"rooms/rFirstGame/rFirstGame.yy",},},
     {"id":{"name":"sPlayer","path":"sprites/sPlayer/sPlayer.yy",},},
     {"id":{"name":"sPrinter","path":"sprites/sPrinter/sPrinter.yy",},},
+    {"id":{"name":"sWorker","path":"sprites/sWorker/sWorker.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rEnter","path":"rooms/rEnter/rEnter.yy",},},
     {"roomId":{"name":"rFirstGame","path":"rooms/rFirstGame/rFirstGame.yy",},},
+    {"roomId":{"name":"rEnter","path":"rooms/rEnter/rEnter.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

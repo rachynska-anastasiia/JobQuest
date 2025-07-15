@@ -35,6 +35,8 @@
   },
   "name":"StevesJobQuest",
   "resources":[
+    {"id":{"name":"oController_G2","path":"objects/oController_G2/oController_G2.yy",},},
+    {"id":{"name":"oPaper_G2","path":"objects/oPaper_G2/oPaper_G2.yy",},},
     {"id":{"name":"oPlayer_G2","path":"objects/oPlayer_G2/oPlayer_G2.yy",},},
     {"id":{"name":"oPlayer","path":"objects/oPlayer/oPlayer.yy",},},
     {"id":{"name":"oPrinter","path":"objects/oPrinter/oPrinter.yy",},},
@@ -45,6 +47,7 @@
     {"id":{"name":"scrMacros","path":"scripts/scrMacros/scrMacros.yy",},},
     {"id":{"name":"sAlert","path":"sprites/sAlert/sAlert.yy",},},
     {"id":{"name":"sDocument","path":"sprites/sDocument/sDocument.yy",},},
+    {"id":{"name":"sPaper","path":"sprites/sPaper/sPaper.yy",},},
     {"id":{"name":"sPlayer","path":"sprites/sPlayer/sPlayer.yy",},},
     {"id":{"name":"sPrinter","path":"sprites/sPrinter/sPrinter.yy",},},
     {"id":{"name":"sSG_bg","path":"sprites/sSG_bg/sSG_bg.yy",},},

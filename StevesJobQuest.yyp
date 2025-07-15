@@ -44,11 +44,8 @@
     {"id":{"name":"rEnter","path":"rooms/rEnter/rEnter.yy",},},
     {"id":{"name":"rFirstGame","path":"rooms/rFirstGame/rFirstGame.yy",},},
     {"id":{"name":"rSecondGame","path":"rooms/rSecondGame/rSecondGame.yy",},},
-<<<<<<< Updated upstream
     {"id":{"name":"scrMacros","path":"scripts/scrMacros/scrMacros.yy",},},
-=======
     {"id":{"name":"sPaper","path":"sprites/sPaper/sPaper.yy",},},
->>>>>>> Stashed changes
     {"id":{"name":"sPlayer","path":"sprites/sPlayer/sPlayer.yy",},},
     {"id":{"name":"sPrinter","path":"sprites/sPrinter/sPrinter.yy",},},
     {"id":{"name":"sSG_bg","path":"sprites/sSG_bg/sSG_bg.yy",},},

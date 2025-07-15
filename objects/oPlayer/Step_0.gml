@@ -54,6 +54,35 @@ if (keyboard_check_pressed(vk_space) and hold_document == -1)
 	}
 }
 
+// --- Взаємодія із працівником ---
+if (keyboard_check_pressed(vk_space) and hold_document != -1)
+{
+	// пошук найближчого працівника
+	var _nearest = noone;
+	var _nearest_dist = interact_radius;
+	
+	with(oWorker)
+	{
+		var _dist = point_distance(x, y, other.x, other.y)
+		if (_dist <= other.interact_radius)
+		{
+			if ( _dist < _nearest_dist)
+			{
+				_nearest = id;
+				_nearest_dist = _dist;
+			}
+		}
+	}
+	
+	if (_nearest != noone)
+	{
+		if (hold_document == _nearest.requested_doc)
+			hold_document = -1;
+		else
+		_nearest.alert_alpha = 1;
+	}
+}
+
 
 // --- IDLE анімація ---
 if x_spd == 0 and y_spd == 0 {image_index = 0;}

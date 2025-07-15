@@ -11,8 +11,8 @@
   "name":"oPaper_G2",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"SecondGame",
+    "path":"folders/Objects/SecondGame.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -2,7 +2,6 @@ var right_key = keyboard_check(vk_right);
 var left_key = keyboard_check(vk_left);
 var up_key = keyboard_check(vk_up);
 var down_key = keyboard_check(vk_down);
-var interact_key_pressed = keyboard_check_pressed(vk_space);
 
 
 // --- Вектор руху ---
@@ -24,65 +23,55 @@ else
 
 
 // --- Взаємодія із принтером ---
-if (keyboard_check_pressed(vk_space) and hold_document == -1)
+if (keyboard_check_pressed(vk_space))
 {
-	// пошук найближчого принтера
-	var _nearest = noone;
-	var _nearest_dist = interact_radius;
-	
-	with(oPrinter)
+	if(hold_document == -1)
 	{
-		var _dist = point_distance(x, y, other.x, other.y)
-		if (_dist <= other.interact_radius)
+		// пошук найближчого принтера
+		var nearest_printer = noone;
+		var nearest_dist = interact_radius;
+	
+		with(oPrinter)
 		{
-			if ( _dist < _nearest_dist)
+			var dist = point_distance(x, y, other.x, other.y)
+			if (dist <= other.interact_radius and dist < nearest_dist)
 			{
-				_nearest = id;
-				_nearest_dist = _dist;
+				nearest_printer = id;
+				nearest_dist = dist;
 			}
 		}
-	}
 	
-	if (_nearest != noone)
-	{
-		//hold_document = _nearest.color;
-		
-		// --- ДЕБАГ ---
-		show_debug_message("Взаємодія з принтером: ID = " + string(_nearest.id));
-		
-		//програти анімацію друкування
-	}
-}
-
-// --- Взаємодія із працівником ---
-if (keyboard_check_pressed(vk_space) and hold_document != -1)
-{
-	// пошук найближчого працівника
-	var _nearest = noone;
-	var _nearest_dist = interact_radius;
-	
-	with(oWorker)
-	{
-		var _dist = point_distance(x, y, other.x, other.y)
-		if (_dist <= other.interact_radius)
+		if (nearest_printer != noone)
 		{
-			if ( _dist < _nearest_dist)
-			{
-				_nearest = id;
-				_nearest_dist = _dist;
-			}
+			hold_document = nearest_printer.image_index;
+			//програти анімацію друкування
 		}
 	}
-	
-	if (_nearest != noone)
+	else
 	{
-		if (hold_document == _nearest.requested_doc)
-			hold_document = -1;
-		else
-		_nearest.alert_alpha = 1;
+		// пошук найближчого працівника
+		var nearest_worker = noone;
+		var nearest_dist = interact_radius;
+		
+		with(oWorker)
+		{
+			var dist = point_distance(x, y, other.x, other.y)
+			if (dist <= other.interact_radius and dist < nearest_dist)
+			{
+				nearest_worker = id;
+				nearest_dist = dist;
+			}
+		}
+	
+		if (nearest_worker != noone)
+		{
+			if (hold_document == nearest_worker.requested_doc)
+				hold_document = -1;
+			else
+				nearest_worker.alert_alpha = 1;
+		}
 	}
 }
-
 
 // --- IDLE анімація ---
 if x_spd == 0 and y_spd == 0 {image_index = 0;}

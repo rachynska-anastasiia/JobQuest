@@ -3,7 +3,7 @@ draw_self();
 if(hold_document != -1)
 {
 	var doc_sprite = sDocument;
-	var doc_offset_y = 12;
+	var doc_offset_y = 25;
 	
 	draw_sprite(sDocument, hold_document, x, y - doc_offset_y);
 }

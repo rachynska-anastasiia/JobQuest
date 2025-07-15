@@ -1,19 +1,27 @@
-// --- Пеерміщення ---
-var h_input = keyboard_check(vk_right) - keyboard_check(vk_left);
-var v_input = keyboard_check(vk_down) - keyboard_check(vk_up);
+var right_key = keyboard_check(vk_right);
+var left_key = keyboard_check(vk_left);
+var up_key = keyboard_check(vk_up);
+var down_key = keyboard_check(vk_down);
+var interact_key_pressed = keyboard_check_pressed(vk_space);
 
-if (h_input != 0 || v_input != 0)
+
+// --- Вектор руху ---
+x_spd = (right_key - left_key) * move_spd;
+y_spd = (down_key - up_key) * move_spd;
+
+
+// --- Переміщення ---
+if x_spd != 0 and y_spd != 0
 {
-    // обчислення напрямку
-    face_dir = point_direction(0, 0, h_input, v_input);
-
-    // нормалізований рух
-    var x_spd = lengthdir_x(move_spd, face_dir);
-    var y_spd = lengthdir_y(move_spd, face_dir);
-
-    x += x_spd;
-    y += y_spd;
+	x += x_spd / sqrt(2);
+	y += y_spd / sqrt(2);
 }
+else
+{
+	x += x_spd;
+	y += y_spd;
+}
+
 
 // --- Взаємодія із принтером ---
 if (keyboard_check_pressed(vk_space) and hold_document == -1)
@@ -45,3 +53,11 @@ if (keyboard_check_pressed(vk_space) and hold_document == -1)
 		//програти анімацію друкування
 	}
 }
+
+
+// --- IDLE анімація ---
+if x_spd == 0 and y_spd == 0 {image_index = 0;}
+
+
+// --- Глибина ---
+depth = -bbox_bottom;

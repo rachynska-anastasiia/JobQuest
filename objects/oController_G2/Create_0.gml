@@ -1,6 +1,7 @@
 missed = 0;
 game_over = false;
 global.controller = id;
+
 total_game_time = room_speed * 26;
 
 paper_interval = room_speed * 3;

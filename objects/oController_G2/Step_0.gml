@@ -1,4 +1,4 @@
-if (missed>3)
+if (missed==3)
 {
 	game_over = true;
 	

@@ -41,6 +41,7 @@
     {"id":{"name":"oPaper_G2","path":"objects/oPaper_G2/oPaper_G2.yy",},},
     {"id":{"name":"oPlayer_G2","path":"objects/oPlayer_G2/oPlayer_G2.yy",},},
     {"id":{"name":"oPlayer","path":"objects/oPlayer/oPlayer.yy",},},
+    {"id":{"name":"oPrinter_G2","path":"objects/oPrinter_G2/oPrinter_G2.yy",},},
     {"id":{"name":"oPrinter","path":"objects/oPrinter/oPrinter.yy",},},
     {"id":{"name":"oTrashBin","path":"objects/oTrashBin/oTrashBin.yy",},},
     {"id":{"name":"oWorker","path":"objects/oWorker/oWorker.yy",},},

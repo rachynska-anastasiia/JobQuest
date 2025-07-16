@@ -1,5 +1,5 @@
 //створюємо 5 листків
-for(var i=0; i<5; i++)
+/*for(var i=0; i<5; i++)
 {
 	//вибираємо принтер
 	var num_of_printer = irandom_range(1,4);
@@ -9,4 +9,4 @@ for(var i=0; i<5; i++)
 	
 	//перезапускаємо таймер
 	alarm[0]=room_speed*3;
-}
+}*/

@@ -1,7 +1,8 @@
 draw_self();
 
-var offset_y = 23;
-draw_sprite(sDocument, requested_doc, x, y - offset_y);
+var offset_y = 19;
+if (has_request)
+	draw_sprite(sDocument, requested_doc, x, y - offset_y);
 
 if (alert_alpha > 0)
 {

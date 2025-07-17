@@ -8,7 +8,7 @@ if(hold_document != -1)
 	draw_sprite(sDocument, hold_document, x, y - doc_offset_y);
 }
 
-
+/*
 // ДЕБАГ: коло радіусу взаємодії
 draw_set_color(c_lime);
 draw_set_alpha(0.3);

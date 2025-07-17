@@ -66,7 +66,15 @@ if (keyboard_check_pressed(vk_space))
 		if (nearest_worker != noone)
 		{
 			if (hold_document == nearest_worker.requested_doc)
+			{
 				hold_document = -1;
+
+				with (nearest_worker)
+				{
+					has_request = false;
+					alarm[0] = irandom_range(120, 300); // 2–5 секунд до нового замовлення
+				}
+			}
 			else
 				nearest_worker.alert_alpha = 1;
 		}

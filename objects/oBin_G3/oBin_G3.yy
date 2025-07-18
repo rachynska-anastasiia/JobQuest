@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"oBin_G3",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"oBin_G3",
   "overriddenProperties":[],

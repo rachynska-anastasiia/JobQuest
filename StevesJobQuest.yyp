@@ -52,6 +52,7 @@
     {"id":{"name":"oBackButton","path":"objects/oBackButton/oBackButton.yy",},},
     {"id":{"name":"oBin_G3","path":"objects/oBin_G3/oBin_G3.yy",},},
     {"id":{"name":"oController_G2","path":"objects/oController_G2/oController_G2.yy",},},
+    {"id":{"name":"oController_G3","path":"objects/oController_G3/oController_G3.yy",},},
     {"id":{"name":"oDialogBeforeFirstGame","path":"objects/oDialogBeforeFirstGame/oDialogBeforeFirstGame.yy",},},
     {"id":{"name":"oDialogBeforeSecondGame","path":"objects/oDialogBeforeSecondGame/oDialogBeforeSecondGame.yy",},},
     {"id":{"name":"oDialogBeforeThirdGame","path":"objects/oDialogBeforeThirdGame/oDialogBeforeThirdGame.yy",},},

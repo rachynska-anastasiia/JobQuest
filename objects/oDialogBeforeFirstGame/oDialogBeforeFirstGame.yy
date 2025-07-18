@@ -10,8 +10,8 @@
   "name":"oDialogBeforeFirstGame",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"DialogTexts",
+    "path":"folders/Objects/DialogTexts.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -1,11 +1,20 @@
 if (missed==3)
 {
-	game_over = true;
+	var sleep_seconds = 3;
+	//приховуємо листочок, що падає
+	oPaper_G2.visible = false;
+	//відтягуємо спавн нового листочка
+	alarm[0]=room_speed*(sleep_seconds+1);
+	//показуємо текст програшу
+	oFiredText.visible = true;
+	//запускаємо таймер до перезапуску гри
+	alarm[2]=room_speed*sleep_seconds;
 	
-	//деактивуємо об'єкти
-	instance_deactivate_all(true);
-	
-	show_message("You are fired(");
-	
-	//room_goto() перехід до іншої кімнати
+}
+
+//коли всі листочки заспавнилися та впали
+if(paper_spawned == papers_to_spawn && instance_number(oPaper_G2) == 0)
+{
+	oWinText.visible = true;
+	alarm[1]=room_speed*3;
 }

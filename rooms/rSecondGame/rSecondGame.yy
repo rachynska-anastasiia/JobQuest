@@ -13,6 +13,8 @@
     {"name":"inst_65438067","path":"rooms/rSecondGame/rSecondGame.yy",},
     {"name":"inst_6650A4D8","path":"rooms/rSecondGame/rSecondGame.yy",},
     {"name":"inst_6B68B725","path":"rooms/rSecondGame/rSecondGame.yy",},
+    {"name":"inst_729E78C8","path":"rooms/rSecondGame/rSecondGame.yy",},
+    {"name":"inst_6F0B999","path":"rooms/rSecondGame/rSecondGame.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -24,13 +26,15 @@
         {"$GMRInstance":"v2","%Name":"inst_65438067","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":1,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_65438067","objectId":{"name":"oPrinter","path":"objects/oPrinter/oPrinter.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":64.0,"y":16.0,},
         {"$GMRInstance":"v2","%Name":"inst_6650A4D8","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":2,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6650A4D8","objectId":{"name":"oPrinter","path":"objects/oPrinter/oPrinter.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":96.0,"y":16.0,},
         {"$GMRInstance":"v2","%Name":"inst_6B68B725","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":3,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6B68B725","objectId":{"name":"oPrinter","path":"objects/oPrinter/oPrinter.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":128.0,"y":16.0,},
+        {"$GMRInstance":"v2","%Name":"inst_729E78C8","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_729E78C8","objectId":{"name":"oWinText","path":"objects/oWinText/oWinText.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":60.0,"y":32.0,},
+        {"$GMRInstance":"v2","%Name":"inst_6F0B999","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6F0B999","objectId":{"name":"oFiredText","path":"objects/oFiredText/oFiredText.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":48.0,"y":32.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"sSG_bg","path":"sprites/sSG_bg/sSG_bg.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"rSecondGame",
   "parent":{
-    "name":"Rooms",
-    "path":"folders/Rooms.yy",
+    "name":"Games",
+    "path":"folders/Rooms/Games.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

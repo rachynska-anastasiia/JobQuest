@@ -78,8 +78,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rFirstGame","path":"rooms/rFirstGame/rFirstGame.yy",},},
     {"roomId":{"name":"rMain","path":"rooms/rMain/rMain.yy",},},
+    {"roomId":{"name":"rFirstGame","path":"rooms/rFirstGame/rFirstGame.yy",},},
     {"roomId":{"name":"rEnter","path":"rooms/rEnter/rEnter.yy",},},
     {"roomId":{"name":"rSecondGame","path":"rooms/rSecondGame/rSecondGame.yy",},},
     {"roomId":{"name":"rAbout","path":"rooms/rAbout/rAbout.yy",},},

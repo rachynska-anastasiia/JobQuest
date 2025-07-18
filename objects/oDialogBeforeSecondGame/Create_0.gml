@@ -2,7 +2,7 @@ texts = [
 	"Well, well, well...", "You passed the first task. \n\nBravo...", 
 	"Now let's see how you gonna pass my challenge. \n\nIt won't be as laughably easy as the first one.",
 	"You need to prove that you can handle stress... Real stress... \n\nLike papers flying out of random printers while you're trying to catch them before they vanish into the bureaucratic void, which we call an office... ",
-	"Good luck, boy... \n\nYou'll need it." , " "
+	"Good luck, boy... You'll need it. \n\n[Press /space/ to do the fist task]" , " "
 	];
 text_stage = 0; //номер рядка
 text_to_show = texts[0]; //рядок для відображення

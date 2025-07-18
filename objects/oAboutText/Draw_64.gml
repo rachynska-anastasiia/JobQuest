@@ -1,5 +1,12 @@
 draw_set_color(c_black);
-draw_set_halign(fa_center);
-draw_set_valign(fa_middle);
-//draw_set_font(fnt_);
-draw_text(display_get_gui_width()/2, display_get_gui_height()/2, "Hello bebe ;)");
+//draw_set_halign(fa_center);
+//draw_set_valign(fa_middle);
+draw_set_font(FontBigger);
+text_to_show = "Hi! \nHere are a few things you should know before you start playing.\nUse this key on your keyboard to...";
+draw_text_ext(150, 90, text_to_show, 30, 1000);
+draw_text(250, 240, "Move right");
+draw_text(250, 378, "Move left");
+draw_text(750, 240, "Move up");
+draw_text(750, 378, "Move down");
+draw_text(250, 500, "Show next sentence");
+draw_text(750, 500, "Show previous sentence");

@@ -7,7 +7,7 @@ texts = [
 	"Don't worry, they won't be difficult for you... \n\nor maybe they will be... \n\nI don't know",
 	"He-He-He",
 	"Never mind, buddy :) \n\nFor the first task you need to give the right papers to our coworkers", 
-	"Good luck! He-He-He \n\n[Press /space/ to do the fist task]"
+	"Good luck! He-He-He \n\n[Press /space/ to do the fist task]", " "
 	];
 text_stage = 0; //номер рядка
 text_to_show = texts[0]; //рядок для відображення

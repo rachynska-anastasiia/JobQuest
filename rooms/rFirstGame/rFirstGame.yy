@@ -29,8 +29,8 @@
   ],
   "name":"rFirstGame",
   "parent":{
-    "name":"Rooms",
-    "path":"folders/Rooms.yy",
+    "name":"Games",
+    "path":"folders/Rooms/Games.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

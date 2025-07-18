@@ -20,7 +20,7 @@ if(keyboard_check_pressed(vk_space))
 		text_timer = 0;
 	}
 	
-	if (text_stage > array_length(texts)-1)
+	if (text_stage >= array_length(texts)-1)
 	{
 		room_goto(rFirstGame);
 	}

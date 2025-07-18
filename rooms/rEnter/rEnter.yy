@@ -19,8 +19,8 @@
   ],
   "name":"rEnter",
   "parent":{
-    "name":"Rooms",
-    "path":"folders/Rooms.yy",
+    "name":"Dialogs",
+    "path":"folders/Rooms/Dialogs.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

@@ -22,7 +22,7 @@ if(keyboard_check_pressed(vk_space))
 	
 	if (text_stage >= array_length(texts)-1)
 	{
-		room_goto(rFirstGame);
+		room_goto(rSecondGame);
 	}
 }
 

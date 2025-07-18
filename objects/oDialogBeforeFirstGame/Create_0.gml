@@ -1,6 +1,6 @@
 texts = [
 	"He-He-He",
-	"So your name is Steve, right?",
+	"So your name is Stevie, right?",
 	"Well... \n\nWelcome to your first day in our office!",
 	"You've already passed the interview, but to become a real employee, you need to complete three control tasks today",
 	"He-He-He",

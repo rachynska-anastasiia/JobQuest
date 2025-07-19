@@ -9,6 +9,21 @@ x_spd = (right_key - left_key) * move_spd;
 y_spd = (down_key - up_key) * move_spd;
 
 
+// --- Встановлення спрайту ---
+mask_index = sprite[DOWN]
+if y_spd = 0
+{
+	if x_spd > 0 {face = RIGHT}
+	else if x_spd < 0 {face = LEFT}
+}
+else if x_spd = 0
+{
+	if y_spd > 0 {face = DOWN} 
+	else if y_spd < 0 {face = UP}
+}
+sprite_index = sprite[face];
+
+
 // --- Переміщення ---
 if x_spd != 0 and y_spd != 0
 {

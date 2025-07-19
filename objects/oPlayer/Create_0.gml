@@ -1,12 +1,12 @@
 // --- База для переміщення ---
 x_spd = 0;
 y_spd = 0;
-move_spd = 1;
+move_spd = 0.75;
 
-sprite[RIGHT] = sPlayer;
-sprite[UP] = sPlayer;
-sprite[LEFT] = sPlayer;
-sprite[DOWN] = sPlayer;
+sprite[RIGHT] = sPlayerRight;
+sprite[UP] = sPlayerUp;
+sprite[LEFT] = sPlayerLeft;
+sprite[DOWN] = sPlayerDown;
 face = DOWN;
 
 hold_document = -1;

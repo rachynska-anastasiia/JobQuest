@@ -13,8 +13,9 @@ if (missed==3)
 }
 
 //коли всі листочки заспавнилися та впали
-if(paper_spawned == papers_to_spawn && instance_number(oPaper_G2) == 0)
+if(!game_over && paper_spawned == papers_to_spawn && instance_number(oPaper_G2) == 0)
 {
 	oWinText.visible = true;
+	game_over=true;
 	alarm[1]=room_speed*3;
 }

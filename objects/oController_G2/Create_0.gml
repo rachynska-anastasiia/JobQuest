@@ -2,6 +2,7 @@ missed = 0;
 
 oPaper_G2.visible = true;
 oFiredText.visible = false;
+game_over=false;
 
 global.controller = id;
 

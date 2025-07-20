@@ -1,16 +1,16 @@
 {
   "$GMSound":"",
-  "%Name":"MaiNMelody",
+  "%Name":"snWarning",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
   },
   "bitDepth":1,
   "bitRate":128,
-  "compression":3,
+  "compression":0,
   "conversionMode":0,
-  "duration":179.98367,
-  "name":"MaiNMelody",
+  "duration":1.0320182,
+  "name":"snWarning",
   "parent":{
     "name":"Sounds",
     "path":"folders/Sounds.yy",
@@ -19,7 +19,7 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"MaiNMelody.mp3",
+  "soundFile":"snWarning.mp3",
   "type":0,
-  "volume":0.05,
+  "volume":0.5,
 }

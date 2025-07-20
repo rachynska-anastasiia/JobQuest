@@ -62,8 +62,8 @@ if (keyboard_check_pressed(vk_space))
 	
 		if (nearest_printer != noone)
 		{
+			audio_play_sound(snPrinter, 1, false);
 			hold_document = nearest_printer.image_index;
-			//програти анімацію друкування
 		}
 	}
 	else
@@ -86,6 +86,7 @@ if (keyboard_check_pressed(vk_space))
 		{
 			if (hold_document == nearest_worker.requested_doc)
 			{
+				audio_play_sound(snPaper, 1, false);
 				hold_document = -1;
 
 				with (nearest_worker)
@@ -100,7 +101,10 @@ if (keyboard_check_pressed(vk_space))
 			    }
 			}
 			else
+			{
+				audio_play_sound(snWarning, 1, false);
 				nearest_worker.alert_alpha = 1;
+			}
 		}
 	}
 	
@@ -121,7 +125,10 @@ if (keyboard_check_pressed(vk_space))
 		}
 	
 		if (nearest_bin != noone)
+		{
+			audio_play_sound(snPaper, 1, false);
 			hold_document = -1;
+		}
 	}
 }
 

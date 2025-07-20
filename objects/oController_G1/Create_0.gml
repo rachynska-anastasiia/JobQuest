@@ -6,7 +6,7 @@ game_over=false;
 
 global.controller = id;
 
-total_game_time = room_speed * 45;
+total_game_time = room_speed * 5;
 
 paper_interval = room_speed * 1.75;
 

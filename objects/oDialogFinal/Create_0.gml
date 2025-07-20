@@ -1,10 +1,5 @@
 texts = [
-	"Well, hello, Stevie...", "I heard you've done wonderfully with your first two tasks. \n\nThat's so good...", 
-	"But...","There's still one more. And this one is from ME.",
-	"You see, around here, meeting deadlines is VERY important.",
-	"So your little mission will be to deliver some documents to our boss - as quickly as possible, and without breaking things in our lovely office.",
-	"Otherwise...", "Well, let's just say, HR will hear about someone's lack of reliability. And that someone might find themselves jobless... \n\nfor quite a while.",
-	"Poor recommendations can be so inconvenient, don't you think so?", "Good luck!\n\n/Press [space] to do the third task/", " "
+	"Well, Stevie... You've successfully completed all the tasks on your first day at work. You're now officially an employee of our office. \nCongratulations :)", " "
 	];
 text_stage = 0; //номер рядка
 text_to_show = texts[0]; //рядок для відображення

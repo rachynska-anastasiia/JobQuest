@@ -57,7 +57,7 @@
     {"id":{"name":"oController_G3","path":"objects/oController_G3/oController_G3.yy",},},
     {"id":{"name":"oDialogBeforeFirstGame","path":"objects/oDialogBeforeFirstGame/oDialogBeforeFirstGame.yy",},},
     {"id":{"name":"oDialogBeforeSecondGame","path":"objects/oDialogBeforeSecondGame/oDialogBeforeSecondGame.yy",},},
-    {"id":{"name":"oDialogBeforeThirdGame","path":"objects/oDialogBeforeThirdGame/oDialogBeforeThirdGame.yy",},},
+    {"id":{"name":"oDialogFinal","path":"objects/oDialogFinal/oDialogFinal.yy",},},
     {"id":{"name":"oExitButton","path":"objects/oExitButton/oExitButton.yy",},},
     {"id":{"name":"oFailedSign_G2","path":"objects/oFailedSign_G2/oFailedSign_G2.yy",},},
     {"id":{"name":"oFallingPaper","path":"objects/oFallingPaper/oFallingPaper.yy",},},

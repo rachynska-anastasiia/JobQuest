@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sPaper",
-    "path":"sprites/sPaper/sPaper.yy",
+    "name":"sDocGrey",
+    "path":"sprites/sDocGrey/sDocGrey.yy",
   },
   "spriteMaskId":null,
   "visible":true,

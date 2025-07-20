@@ -4,7 +4,17 @@ if (barrier_spawned < barrier_to_spawn)
 	
 	//треба ще підібрати позиції для різних об'єктів
 	var x_spawn_pos = 150;
-	var y_spawn_pos = 95;
+	var y_spawn_pos = 90;
+	
+	if(object_to_show == oBin_G3)
+	{
+		y_spawn_pos = 88;
+	}
+	
+	if(object_to_show == oWorker_G3)
+	{
+		y_spawn_pos = 80;
+	}
 	
 	var new_barrieir = instance_create_layer(x_spawn_pos, y_spawn_pos, "Instances", object_to_show);
 	

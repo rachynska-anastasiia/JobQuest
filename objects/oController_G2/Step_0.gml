@@ -1,8 +1,27 @@
+if (missed==1)
+{
+	oFailedSign_G2.visible=true;
+}
+
+if (missed==2)
+{
+	instance_create_layer(144, 18, "Instances", oFailedSign_G2);
+	oFailedSign_G2.visible=true;
+}
+	
 if (missed==3)
 {
-	var sleep_seconds = 3;
+	instance_create_layer(144,37, "Instances", oFailedSign_G2);
+	oFailedSign_G2.visible=true;
+	var sleep_seconds = 2;
+	game_over=true;
+	
 	//приховуємо листочок, що падає
-	oPaper_G2.visible = false;
+	if(instance_exists(oPaper_G2))
+	{
+		oPaper_G2.visible = false;
+	}
+	
 	//відтягуємо спавн нового листочка
 	alarm[0]=room_speed*(sleep_seconds+1);
 	//показуємо текст програшу

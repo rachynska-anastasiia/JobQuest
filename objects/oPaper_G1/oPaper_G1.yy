@@ -1,15 +1,16 @@
 {
   "$GMObject":"",
-  "%Name":"oSettingButton",
+  "%Name":"oPaper_G1",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"oPlayer_G1","path":"objects/oPlayer_G1/oPlayer_G1.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"oSettingButton",
+  "name":"oPaper_G1",
   "overriddenProperties":[],
   "parent":{
-    "name":"MainWindow",
-    "path":"folders/Objects/MainWindow.yy",
+    "name":"FirstGame",
+    "path":"folders/Objects/FirstGame.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -29,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"sDocGrey",
+    "path":"sprites/sDocGrey/sDocGrey.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

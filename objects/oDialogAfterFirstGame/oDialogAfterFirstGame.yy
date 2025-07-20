@@ -1,16 +1,17 @@
 {
   "$GMObject":"",
-  "%Name":"oPaper_G2",
+  "%Name":"oDialogAfterFirstGame",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"oPlayer_G2","path":"objects/oPlayer_G2/oPlayer_G2.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":64,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"oPaper_G2",
+  "name":"oDialogAfterFirstGame",
   "overriddenProperties":[],
   "parent":{
-    "name":"SecondGame",
-    "path":"folders/Objects/SecondGame.yy",
+    "name":"DialogTexts",
+    "path":"folders/Objects/DialogTexts.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -30,10 +31,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"sDocGrey",
-    "path":"sprites/sDocGrey/sDocGrey.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

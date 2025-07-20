@@ -8,8 +8,8 @@
   "name":"oPrinter",
   "overriddenProperties":[],
   "parent":{
-    "name":"FirstGame",
-    "path":"folders/Objects/FirstGame.yy",
+    "name":"SecondGame",
+    "path":"folders/Objects/SecondGame.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -1,5 +1,5 @@
 texts = [
-	"[ Press [shift] to return to the menu ]\n\nHe-He-He",
+	"[ Press [shift] to return to the menu and [space] to continue ]\n\nHe-He-He",
 	"So your name is Stevie, right?",
 	"Well... \n\nWelcome to your first day in our office!",
 	"You've already passed the interview, but to become a real employee, you need to complete two control tasks today",

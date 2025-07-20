@@ -12,7 +12,7 @@ if (missed==3)
 	instance_create_layer(144,36, "Instances", oFailedSign_G2);
 	oFailedSign_G2.visible=true;
 	
-	var sleep_seconds = 2;
+	var sleep_seconds = 1;
 	game_over=true;
 	
 	//приховуємо листочок, що падає
@@ -33,5 +33,5 @@ if(!game_over && paper_spawned == papers_to_spawn && instance_number(oPaper_G2) 
 {
 	oWinText.visible = true;
 	game_over=true;
-	alarm[1]=room_speed*3;
+	alarm[1]=room_speed*2;
 }

@@ -1,4 +1,4 @@
-y+=0.5;
+y+=0.65;
 
 if (y>room_height-sprite_height/2)
 {

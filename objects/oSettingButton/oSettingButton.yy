@@ -29,10 +29,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"sSettingSign",
-    "path":"sprites/sSettingSign/sSettingSign.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

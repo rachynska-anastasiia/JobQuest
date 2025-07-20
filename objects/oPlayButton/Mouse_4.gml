@@ -1,2 +1,2 @@
 //room_goto(rEnter);
-room_goto(rAfterSecondGame);
+room_goto(rSecondGame);

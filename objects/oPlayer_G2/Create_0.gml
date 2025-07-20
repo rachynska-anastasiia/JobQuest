@@ -1,2 +1,2 @@
-move_spd = 0.75;
+move_spd = 0.6;
 face_dir = 90;

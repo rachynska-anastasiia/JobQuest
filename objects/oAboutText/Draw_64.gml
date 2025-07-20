@@ -8,5 +8,5 @@ draw_text(275, 215, "Move right");
 draw_text(275, 320, "Move left");
 draw_text(750, 215, "Move up");
 draw_text(750, 320, "Move down");
-draw_text(500, 435, "Show next sentence");
+draw_text(500, 435, "Show next sentence and interact");
 draw_text(390, 550, "Show previous sentence");

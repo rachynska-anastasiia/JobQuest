@@ -109,6 +109,7 @@
     {"id":{"name":"sDocGrey","path":"sprites/sDocGrey/sDocGrey.yy",},},
     {"id":{"name":"sDocument","path":"sprites/sDocument/sDocument.yy",},},
     {"id":{"name":"sExit","path":"sprites/sExit/sExit.yy",},},
+    {"id":{"name":"sFinalTitle","path":"sprites/sFinalTitle/sFinalTitle.yy",},},
     {"id":{"name":"sFirstGame_BG","path":"sprites/sFirstGame_BG/sFirstGame_BG.yy",},},
     {"id":{"name":"sJoel","path":"sprites/sJoel/sJoel.yy",},},
     {"id":{"name":"sLooseText","path":"sprites/sLooseText/sLooseText.yy",},},

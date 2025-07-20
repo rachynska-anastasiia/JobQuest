@@ -2,12 +2,18 @@
 if(keyboard_check(vk_right) && !keyboard_check(vk_left))
 {
 	x+=move_spd;
+	oPlayer_G2.sprite_index = sPlayerRight;
 }
-
 //якщо нажали на ліву кнопку й не натискаємо праву
-if(keyboard_check(vk_left) && !keyboard_check(vk_right))
+else if(keyboard_check(vk_left) && !keyboard_check(vk_right))
 {
 	x-=move_spd;
+	oPlayer_G2.sprite_index = sPlayerLeft;
+}
+//якщо стоїть
+else
+{
+	oPlayer_G2.sprite_index = sPlayerStatic;
 }
 
 //щоб не виходив за межі кімнати

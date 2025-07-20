@@ -36,4 +36,8 @@ if (keyboard_check_pressed(vk_shift))
 		visible_characters = 0;
 		text_timer = 0;
 	}
+	if (text_stage == 0)
+	{
+		room_goto(rMain);
+	}
 }

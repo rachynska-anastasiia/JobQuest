@@ -9,9 +9,9 @@ if (missed==2)
 	
 if (missed==3)
 {
+	if(!game_over)audio_play_sound(snLoose, 3, false);
 	instance_create_layer(144,36, "Instances", oFailedSign_G1);
 	oFailedSign_G1.visible=true;
-	audio_play_sound(snLoose, 2, false);
 	
 	var sleep_seconds = 1;
 	game_over=true;

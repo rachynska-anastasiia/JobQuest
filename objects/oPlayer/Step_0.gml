@@ -1,3 +1,8 @@
+if (oGameController.game_over or oGameController.game_win)
+    exit;
+
+
+
 var right_key = keyboard_check(vk_right);
 var left_key = keyboard_check(vk_left);
 var up_key = keyboard_check(vk_up);
@@ -89,6 +94,11 @@ if (keyboard_check_pressed(vk_space))
 					has_request = false;
 					alarm[0] = irandom_range(120, 300); // 2–5 секунд до нового замовлення
 				}
+				
+				with (oGameController)
+			    {
+			        if (!game_win) delivered_documents += 1;
+			    }
 			}
 			else
 				nearest_worker.alert_alpha = 1;

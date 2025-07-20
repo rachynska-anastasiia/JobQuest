@@ -11,6 +11,7 @@ if (missed==3)
 {
 	instance_create_layer(144,36, "Instances", oFailedSign_G1);
 	oFailedSign_G1.visible=true;
+	audio_play_sound(snLoose, 2, false);
 	
 	var sleep_seconds = 1;
 	game_over=true;
@@ -32,6 +33,7 @@ if (missed==3)
 if(!game_over && paper_spawned == papers_to_spawn && instance_number(oPaper_G1) == 0)
 {
 	oWinText.visible = true;
+	audio_play_sound(snWin, 2, false);
 	game_over=true;
 	alarm[1]=room_speed*2;
 }

@@ -5,8 +5,8 @@ texts = [
 	"You've already passed the interview, but to become a real employee, you need to complete two control tasks today",
 	"He-He-He",
 	"Don't worry, they won't be difficult for you... or maybe they will be... \n\nI don't know",
-	"He-He-He",
-	"Never mind, buddy :) \n\nFor the first task, you need to give the right papers to our coworkers", 
+	"He-He-He \n\nNever mind, buddy :)",
+	"For the first task, you need to catch papers flying out of random printers before they vanish into the bureaucratic void, which we call an office...", 
 	"Good luck! He-He-He \n\n[ Press [space] to do the fist task ]", " "
 	];
 text_stage = 0; //номер рядка

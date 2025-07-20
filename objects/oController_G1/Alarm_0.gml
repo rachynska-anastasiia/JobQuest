@@ -4,7 +4,7 @@ if (paper_spawned < papers_to_spawn)
 	
 	var printer_num = irandom_range(1,4);
 	
-	instance_create_layer(printer_num*32, 10, "Instances", oPaper_G2);
+	instance_create_layer(printer_num*32, 10, "Instances", oPaper_G1);
 	
 	paper_spawned += 1;
 	

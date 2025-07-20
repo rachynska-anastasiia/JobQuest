@@ -2,7 +2,7 @@ texts = [
 	"[ Press [shift] to return to the menu ]\n\nHe-He-He",
 	"So your name is Stevie, right?",
 	"Well... \n\nWelcome to your first day in our office!",
-	"You've already passed the interview, but to become a real employee, you need to complete three control tasks today",
+	"You've already passed the interview, but to become a real employee, you need to complete two control tasks today",
 	"He-He-He",
 	"Don't worry, they won't be difficult for you... or maybe they will be... \n\nI don't know",
 	"He-He-He",

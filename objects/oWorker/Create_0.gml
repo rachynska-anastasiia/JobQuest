@@ -1,3 +1,5 @@
+depth = -bbox_bottom;
+
 randomize();
 
 has_request = true;

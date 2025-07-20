@@ -1,7 +1,7 @@
 // --- База для переміщення ---
 x_spd = 0;
 y_spd = 0;
-move_spd = 0.85;
+move_spd = 0.9;
 
 sprite[RIGHT] = sPlayerRight;
 sprite[UP] = sPlayerUp;

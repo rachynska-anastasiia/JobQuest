@@ -2,7 +2,6 @@ if (oGameController.game_over or oGameController.game_win)
     exit;
 
 
-
 if (alert_alpha > 0)
 	alert_alpha -= 0.01;
 

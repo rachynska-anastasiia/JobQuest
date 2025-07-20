@@ -12,4 +12,4 @@ face = DOWN;
 hold_document = -1;
 
 // --- Для інтеракції ---
-interact_radius = 16;
+interact_radius = 20;

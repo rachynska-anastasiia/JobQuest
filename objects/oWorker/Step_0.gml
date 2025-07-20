@@ -20,6 +20,6 @@ if (has_request)
             if (!game_over) missed_requests += 1;
         }
 
-        alarm[0] = irandom_range(120, 240); // пауза перед новим запитом
+        alarm[0] = irandom_range(150, 300); // пауза перед новим запитом
     }
 }

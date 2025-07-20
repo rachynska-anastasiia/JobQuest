@@ -1,7 +1,6 @@
 if (oGameController.game_over or oGameController.game_win)
     exit;
-
-
+	
 
 var right_key = keyboard_check(vk_right);
 var left_key = keyboard_check(vk_left);
